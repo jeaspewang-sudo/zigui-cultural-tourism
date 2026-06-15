@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#f47a24">
+  <meta name="color-scheme" content="light">
+  <title>诗画秭归 · 智慧文旅展示版</title>
+  <link rel="stylesheet" href="gov-report.css?v=2.0.1">
+</head>
+<body>
+  <header class="demo-topbar">
+    <a class="brand" href="#top" aria-label="返回首页">
+      <span>秭</span>
+      <b>诗画秭归</b>
+      <small>智慧文旅展示版</small>
+    </a>
+    <nav aria-label="页面导航">
+      <a href="#highlights">两大亮点</a>
+      <a href="#live-demo">产品体验</a>
+      <a href="#agent">橙小归</a>
+      <a href="index.html?view=map">游客端</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <img class="hero-bg" src="assets/zigui-hero.png" alt="秭归峡江山水">
+      <div class="hero-wash"></div>
+      <div class="hero-content">
+        <p class="eyebrow">诗画秭归 · 智慧文旅游客服务入口</p>
+        <h1>一部手机游秭归<br>一屏统览文旅服务</h1>
+        <p class="hero-text">围绕屈原文化、峡江山水和中国橙乡，构建面向游客的统一服务入口，让游前规划、游中导览、智能问答和便民服务集中呈现。</p>
+        <div class="hero-actions">
+          <a href="#live-demo">查看产品体验</a>
+          <a href="index.html?view=map">打开游客端</a>
+        </div>
+      </div>
+      <div class="hero-card" aria-label="项目亮点">
+        <span>两大亮点</span>
+        <strong>全览地图<br>橙小归AI智能体</strong>
+      </div>
+    </section>
+
+    <section class="quick-metrics" aria-label="核心能力">
+      <article><b>6</b><span>类游客服务</span><small>导览、行程、问答、美食、交通、应急</small></article>
+      <article><b>36</b><span>条基础知识</span><small>景区、预算、亲子、老人、交通、美食</small></article>
+      <article><b>2</b><span>大核心亮点</span><small>全览地图与橙小归AI智能体</small></article>
+      <article><b>1</b><span>个统一入口</span><small>游客端与管理端可继续扩展</small></article>
+    </section>
+
+    <section class="highlights" id="highlights">
+      <div class="section-head">
+        <p>核心亮点</p>
+        <h2>以“一张地图 + 一个智能体”重塑游客服务入口</h2>
+        <span class="highlight-summary">全览地图解决游客“去哪、怎么去、附近有什么”的问题；橙小归AI智能体解决游客“怎么安排、怎么省心、怎么消费”的问题。</span>
+      </div>
+      <div class="highlight-grid">
+        <article>
+          <img src="assets/zigui-tourism-map-v2.png" alt="秭归全览地图">
+          <div>
+            <small>亮点一</small>
+            <h3>全览地图</h3>
+            <p>把屈原故里、峡江山水、橙乡体验、美食特产、停车厕所等文旅资源集中到一张图中，让游客进入秭归后能够快速理解区域关系和游玩动线。</p>
+          </div>
+        </article>
+        <article>
+          <img src="assets/chengxiaogui.png" alt="橙小归AI智能体">
+          <div>
+            <small>亮点二</small>
+            <h3>橙小归AI智能体</h3>
+            <p>面向游客提供路线推荐、预算建议、美食咨询、亲子老人出行建议和便民服务引导，让秭归文旅从“信息展示”升级为“主动服务”。</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="stage" id="live-demo">
+      <div class="section-head">
+        <p>产品体验</p>
+        <h2>游客端核心服务入口</h2>
+        <span>这一部分展示游客真实使用路径：先看到推荐内容，再通过全览地图理解空间分布，随后由橙小归完成路线、预算和服务咨询。</span>
+      </div>
+
+      <div class="demo-switch" role="tablist" aria-label="体验场景切换">
+        <button class="active" type="button" data-scene="home">游客首页</button>
+        <button type="button" data-scene="route">全域导览</button>
+        <button type="button" data-scene="agent">橙小归</button>
+        <button type="button" data-scene="service">便民服务</button>
+      </div>
+
+      <div class="demo-board">
+        <aside class="talk-track">
+          <small>体验说明</small>
+          <h3 id="talkTitle">第一步：让游客一眼知道怎么玩</h3>
+          <p id="talkBody">首页直接聚合当季推荐、热门线路、预算建议和服务入口，减少游客到处搜索的成本。</p>
+          <ul id="talkPoints">
+            <li>突出屈原文化、峡江山水、中国橙乡。</li>
+            <li>游前规划和游中服务在同一个入口完成。</li>
+            <li>从“今日推荐”进入行程生成。</li>
+          </ul>
+        </aside>
+
+        <div class="phone-shell" aria-label="手机端体验画面">
+          <div class="phone-status"><span>9:41</span><b>诗画秭归</b><i></i></div>
+          <div class="phone-screen" id="phoneScreen"></div>
+        </div>
+
+        <aside class="scene-proof">
+          <small>服务价值</small>
+          <div class="proof-card">
+            <b id="proofOne">游客体验更顺</b>
+            <span id="proofOneText">把推荐、路线、问答、导航、服务聚合到首页。</span>
+          </div>
+          <div class="proof-card">
+            <b id="proofTwo">文旅资源更集中</b>
+            <span id="proofTwoText">景区、美食、交通、公共服务可以统一维护。</span>
+          </div>
+          <div class="proof-card accent">
+            <b id="proofThree">建设价值</b>
+            <span id="proofThreeText">它是一个可持续运营的游客服务入口。</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="agent-section" id="agent">
+      <div class="section-head">
+        <p>AI智能体</p>
+        <h2>橙小归让游客咨询变成智能服务</h2>
+        <span>围绕景区、美食、交通、预算和客群偏好，提供更贴近真实出行需求的问答与推荐。</span>
+      </div>
+      <div class="explain-band">
+        <article><b>它解决什么</b><p>游客常见问题分散在攻略、地图、景区公告和社交平台里，橙小归把这些信息组织成可直接理解的答案。</p></article>
+        <article><b>它如何服务游客</b><p>根据时间、预算、同行人群和兴趣偏好，推荐景点组合、餐饮选择、交通方式和注意事项。</p></article>
+        <article><b>它带来什么价值</b><p>减少人工重复咨询，提升游客决策效率，同时把美食、特产、活动和公共服务自然连接起来。</p></article>
+      </div>
+      <div class="agent-grid">
+        <article>
+          <small>游客问</small>
+          <h3>两天一晚，预算600元，第一次来秭归怎么玩？</h3>
+          <p>建议第一天屈原故里文化旅游区、三峡竹海、夜晚滨江散步；第二天九畹溪或三峡大坝方向联动。预算可按门票交通约180-260元、餐饮160-220元、住宿180-260元拆分。</p>
+        </article>
+        <article>
+          <small>游客问</small>
+          <h3>带老人小孩，路线别太累，有什么推荐？</h3>
+          <p>优先选择屈原故里、县城滨江、脐橙采摘体验和近距离美食街区，减少爬坡和长时间换乘；把高强度峡谷漂流类项目作为备选。</p>
+        </article>
+        <article>
+          <small>游客问</small>
+          <h3>秭归有什么值得吃和带走的？</h3>
+          <p>推荐峡江肥鱼、榨广椒炒腊肉、土家抬格子、脐橙鲜果和脐橙相关伴手礼；后续可接入商户位置、菜单、营业时间和导航服务。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="dashboard" id="dashboard">
+      <div class="section-head">
+        <p>服务成效</p>
+        <h2>运营看板作为后续管理支撑</h2>
+        <span>在两大亮点形成游客入口之后，运营看板用于观察游客关注什么、服务压力在哪里、哪些资源需要重点运营。</span>
+      </div>
+      <div class="explain-band dashboard-explain">
+        <article><b>看游客需求</b><p>通过咨询、路线生成、美食点击和停车查询，判断游客在不同时间段的真实关注点。</p></article>
+        <article><b>看服务压力</b><p>节假日可关注停车、厕所、天气、客流和求助等服务情况，辅助现场保障和分流提醒。</p></article>
+        <article><b>看运营效果</b><p>活动、美食、特产和线路推荐是否被点击，可以反向优化内容投放和文旅产品组合。</p></article>
+      </div>
+      <div class="dash-layout">
+        <div class="dash-card large">
+          <div class="dash-title"><b>今日重点景区游客量</b><span>样例数据</span></div>
+          <div class="bar-row"><span>屈原故里</span><i style="--w:92%"></i><b>8,620</b></div>
+          <div class="bar-row"><span>三峡竹海</span><i style="--w:71%"></i><b>5,380</b></div>
+          <div class="bar-row"><span>九畹溪</span><i style="--w:64%"></i><b>4,920</b></div>
+          <div class="bar-row"><span>脐橙公园</span><i style="--w:52%"></i><b>3,460</b></div>
+          <div class="bar-row"><span>木鱼岛</span><i style="--w:46%"></i><b>2,980</b></div>
+        </div>
+        <div class="dash-card">
+          <small>AI咨询</small>
+          <strong>1,286 次</strong>
+          <p>高频问题集中在预算、亲子路线、老人友好、美食推荐和交通停车。</p>
+        </div>
+        <div class="dash-card orange">
+          <small>美食热度</small>
+          <strong>峡江肥鱼 TOP1</strong>
+          <p>美食点击 2,310 次，脐橙伴手礼点击 1,480 次。</p>
+        </div>
+        <div class="dash-card">
+          <small>交通服务</small>
+          <strong>停车查询 806 次</strong>
+          <p>屈原故里、县城滨江、脐橙公园周边停车关注度较高。</p>
+        </div>
+        <div class="dash-card">
+          <small>热门线路</small>
+          <strong>文化 + 橙乡一日游</strong>
+          <p>屈原故里、木鱼岛、脐橙主题体验组合更适合首次到访游客。</p>
+        </div>
+        <div class="dash-card">
+          <small>公共服务</small>
+          <strong>厕所/充电查询上升</strong>
+          <p>可用于优化景区提示、服务设施标注和节假日保障安排。</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="flow">
+      <div class="section-head">
+        <p>展示路径</p>
+        <h2>建议按“两大亮点”展开</h2>
+      </div>
+      <div class="flow-line">
+        <article><span>01</span><b>打开首页</b><p>说明它是秭归文旅统一游客服务入口。</p></article>
+        <article><span>02</span><b>看全览地图</b><p>呈现景区、美食、交通、公共服务一张图。</p></article>
+        <article><span>03</span><b>问橙小归</b><p>输入预算、亲子、交通、美食等游客问题。</p></article>
+        <article><span>04</span><b>生成路线</b><p>把景区、餐饮、公共服务串成行程。</p></article>
+      </div>
+      <div class="bottom-actions">
+        <a href="index.html?view=map">进入游客端</a>
+        <a href="#top">回到顶部</a>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    const scenes = {
+      home: {
+        title: '第一步：让游客一眼知道怎么玩',
+        body: '首页直接聚合当季推荐、热门线路、预算建议和服务入口，减少游客到处搜索的成本。',
+        points: ['突出屈原文化、峡江山水、中国橙乡。', '游前规划和游中服务在同一个入口完成。', '从“今日推荐”进入行程生成。'],
+        proof: ['游客体验更顺', '把推荐、路线、问答、导航、服务聚合到首页。', '文旅资源更集中', '景区、美食、交通、公共服务可以统一维护。', '建设价值', '它是一个可持续运营的游客服务入口。'],
+        screen: `
+          <section class="mini-hero">
+            <img src="assets/zigui-hero.png" alt="">
+            <div><small>今日推荐</small><b>橙香峡江一日游</b><span>屈原故里 · 滨江漫游 · 脐橙体验</span></div>
+          </section>
+          <div class="mini-grid">
+            <span>智能行程</span><span>景区导览</span><span>美食特产</span><span>交通停车</span>
+          </div>
+          <div class="mini-card"><b>预算参考</b><p>300-600元可覆盖一日游餐饮、交通和基础体验。</p></div>
+          <div class="mini-list"><b>热门推荐</b><p>屈原故里文化旅游区</p><p>三峡竹海生态风景区</p><p>九畹溪休闲体验线</p></div>`
+      },
+      route: {
+        title: '第二步：用稳定导览呈现全域资源',
+        body: '全览地图把秭归文旅资源、服务设施和推荐线路集中呈现，帮助游客快速建立空间认知。',
+        points: ['景区、餐饮、停车、厕所、交通点位统一呈现。', '按家庭游、研学游、自驾游切换推荐路线。', '后续可接入真实导航、客流和停车余位。'],
+        proof: ['全域资源一张图', '直观呈现秭归文旅资源整合能力。', '游客服务可触达', '需要什么服务，就从地图进入。', '建设价值', '先保证可靠，再逐步升级沉浸式能力。'],
+        screen: `
+          <section class="mini-map">
+            <img src="assets/zigui-tourism-map-v2.png" alt="">
+            <i class="pin p1">屈原故里</i><i class="pin p2">三峡竹海</i><i class="pin p3">九畹溪</i>
+          </section>
+          <div class="route-chip"><b>亲子轻松线</b><span>县城出发 · 少换乘 · 午餐方便</span></div>
+          <div class="mini-list"><b>沿途服务</b><p>停车场 12处</p><p>公共厕所 18处</p><p>游客咨询点 6处</p></div>`
+      },
+      agent: {
+        title: '第三步：橙小归提供智能问答与路线建议',
+        body: '游客可以直接咨询预算、路线、美食、交通和老人小孩怎么安排，橙小归将信息转化为可执行的出行建议。',
+        points: ['支持按预算生成建议。', '支持不同客群的路线取舍。', '回答后能继续跳转路线和服务入口。'],
+        proof: ['咨询承接能力', '常见问题不再全部依赖人工窗口。', '消费引导能力', '美食、特产、活动可以自然推荐。', '建设价值', '橙小归是游客服务和产业转化的入口。'],
+        screen: `
+          <div class="chat">
+            <p class="bot">我是橙小归，可以帮你安排秭归路线、预算、美食和交通。</p>
+            <p class="user">两天一晚预算600怎么玩？</p>
+            <p class="bot">建议第一天屈原故里+滨江夜游，第二天三峡竹海或九畹溪。预算按住宿220、餐饮180、交通120、体验80预留。</p>
+            <p class="user">带老人小孩呢？</p>
+            <p class="bot">优先低强度路线：屈原故里、滨江、脐橙采摘和县城美食，避开长时间徒步。</p>
+          </div>`
+      },
+      service: {
+        title: '第四步：把便民服务做成可运营入口',
+        body: '游客端不是只看景点，还要解决停车、厕所、天气、求助、公告和投诉等实际问题。',
+        points: ['节假日可推送分流和停车提示。', '应急服务入口清晰，减少游客焦虑。', '后台可沉淀高频问题和服务短板。'],
+        proof: ['服务更及时', '游客遇到问题能快速找到入口。', '管理更有依据', '咨询、求助、投诉可以形成数据。', '建设价值', '从“展示秭归”升级为“服务秭归游客”。'],
+        screen: `
+          <div class="service-grid">
+            <span><b>停车余位</b><small>县城核心区 326</small></span>
+            <span><b>公共厕所</b><small>最近 280米</small></span>
+            <span><b>天气提醒</b><small>午后有阵雨</small></span>
+            <span><b>游客求助</b><small>一键联系</small></span>
+          </div>
+          <div class="mini-card warn"><b>节假日提示</b><p>屈原故里周边停车压力上升，建议游客选择外围停车点换乘。</p></div>`
+      }
+    };
+
+    const screen = document.querySelector('#phoneScreen');
+    const title = document.querySelector('#talkTitle');
+    const body = document.querySelector('#talkBody');
+    const points = document.querySelector('#talkPoints');
+    const proofEls = ['#proofOne', '#proofOneText', '#proofTwo', '#proofTwoText', '#proofThree', '#proofThreeText'].map((selector) => document.querySelector(selector));
+
+    function renderScene(name) {
+      const scene = scenes[name];
+      screen.innerHTML = scene.screen;
+      title.textContent = scene.title;
+      body.textContent = scene.body;
+      points.innerHTML = scene.points.map((item) => `<li>${item}</li>`).join('');
+      proofEls.forEach((el, index) => { el.textContent = scene.proof[index]; });
+      document.querySelectorAll('.demo-switch button').forEach((button) => {
+        button.classList.toggle('active', button.dataset.scene === name);
+      });
+    }
+
+    document.querySelectorAll('.demo-switch button').forEach((button) => {
+      button.addEventListener('click', () => renderScene(button.dataset.scene));
+    });
+
+    window.renderGovScene = renderScene;
+    renderScene('home');
+  </script>
+</body>
+</html>

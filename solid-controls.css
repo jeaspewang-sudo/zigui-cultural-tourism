@@ -1,0 +1,335 @@
+/* Clear solid controls: no glass effect */
+button {
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+
+.glass-btn {
+  background: #fff !important;
+  border: 2px solid #fff !important;
+  color: #7b2d0c !important;
+  box-shadow: 0 10px 24px rgba(62, 22, 6, .2);
+}
+
+.glass-btn .play {
+  border-color: #e55a1d;
+  color: #e55a1d;
+}
+
+.light-btn {
+  background: #fff4df !important;
+  border: 2px solid #fff4df !important;
+  color: #7c2d0b !important;
+  font-weight: 700;
+  box-shadow: 0 9px 20px rgba(76, 25, 5, .2);
+}
+
+.outline-btn {
+  border: 2px solid #e7571b;
+  background: #e7571b !important;
+}
+
+.nav-link.active {
+  border: 1px solid #f2d2bc;
+  background: #fff !important;
+}
+
+.filter-tabs button,
+.choice-row button,
+.food-filter button {
+  background: #fff;
+  border-width: 2px;
+}
+
+.filter-tabs button.active,
+.choice-row button.selected,
+.food-filter button.active {
+  background: #f26422 !important;
+  color: #fff !important;
+}
+
+.trip-actions button {
+  background: #8c2d0b;
+  border: 2px solid #d9875f;
+}
+
+.trip-actions .solid {
+  background: #ffca51;
+  border-color: #ffca51;
+}
+
+.map-tools button {
+  background: #fff !important;
+  border: 2px solid #f3c09f;
+}
+
+.mascot-welcome > button {
+  background: #e7561a !important;
+  border: 2px solid #e7561a;
+  box-shadow: 0 8px 18px rgba(211, 72, 17, .2);
+}
+
+.mascot-chat > div:nth-of-type(2) button {
+  background: #fff !important;
+  border: 2px solid #f0d6c4 !important;
+}
+
+.mascot-chat {
+  width: 390px;
+  max-height: min(680px, calc(100vh - 145px));
+  display: none;
+  grid-template-rows: auto 1fr auto auto auto;
+  gap: 12px;
+  padding: 18px;
+  border-radius: 18px;
+}
+
+.mascot-chat.open {
+  display: grid !important;
+}
+
+.chat-log {
+  min-height: 210px;
+  max-height: 330px;
+  overflow: auto;
+  padding: 12px;
+  border: 1px solid #f2d9c4;
+  border-radius: 14px;
+  background: #fff8ef;
+}
+
+.chat-message {
+  width: fit-content;
+  max-width: 92%;
+  margin: 0 0 10px;
+  padding: 10px 12px;
+  border-radius: 13px;
+  font-size: 12px;
+  line-height: 1.65;
+  white-space: pre-line;
+}
+
+.chat-message.bot {
+  background: #fff;
+  color: #6a3217;
+  border: 1px solid #f1d8c4;
+}
+
+.chat-message.user {
+  margin-left: auto;
+  background: #e7561a;
+  color: #fff;
+}
+
+.chat-prompts {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 7px;
+}
+
+.chat-prompts button {
+  min-height: 38px;
+  border: 1px solid #f0d6c4;
+  border-radius: 10px;
+  background: #fff;
+  color: #7b3a1d;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.chat-form {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 8px;
+}
+
+.chat-form input {
+  min-width: 0;
+  border: 2px solid #f0d6c4;
+  border-radius: 12px;
+  background: #fff;
+  padding: 11px 12px;
+  color: #5b2b12;
+  outline: 0;
+  font-size: 12px;
+}
+
+.chat-form input:focus {
+  border-color: #f26422;
+  box-shadow: 0 0 0 3px rgba(242,100,34,.12);
+}
+
+.chat-form button {
+  border: 0;
+  border-radius: 12px;
+  background: #e7561a;
+  color: #fff;
+  padding: 0 14px;
+  font-weight: 800;
+}
+
+.help-list button {
+  background: #fff8ef !important;
+  border: 1px solid #f3dfce;
+}
+
+.food-route > button {
+  border: 2px solid #ffd05a;
+}
+
+.food-open {
+  display: inline-block !important;
+  margin-top: 4px;
+  padding: 9px 12px !important;
+  border-radius: 10px !important;
+  background: #f26422 !important;
+  color: #fff !important;
+}
+
+.hero-mascot {
+  width: 320px;
+  height: 390px;
+  border: 0;
+  background: transparent !important;
+  color: #fff;
+  backdrop-filter: none;
+  box-shadow: none;
+  overflow: visible;
+  transform: translate3d(var(--mascot-x, 0), var(--mascot-y, 0), 0);
+  transition: transform .7s cubic-bezier(.2,.8,.2,1);
+}
+
+.hero-mascot:hover {
+  transform: translate3d(var(--mascot-x, 0), calc(var(--mascot-y, 0) - 5px), 0);
+}
+
+.hero-mascot img {
+  width: 245px;
+  height: 365px;
+  right: 5px;
+  bottom: -20px;
+  animation: mascotLiving 5.5s ease-in-out infinite;
+  transform-origin: 55% 90%;
+}
+
+.hero-mascot span {
+  left: -25px;
+  top: 85px;
+  max-width: 140px;
+  padding-left: 13px;
+  border-left: 1px solid rgba(255, 209, 140, .7);
+  text-shadow: 0 2px 12px rgba(0,0,0,.35);
+}
+
+.hero-mascot small {
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+  color: #f1cf9a;
+  letter-spacing: 2px;
+}
+
+.hero-mascot b {
+  margin-top: 8px;
+  color: #fff;
+  font-family: "Noto Serif SC", "STSong", serif;
+  font-size: 20px;
+}
+
+.hero-mascot::after {
+  content: "";
+  left: 70px;
+  bottom: -7px;
+  width: 210px;
+  height: 38px;
+  padding: 0;
+  border-radius: 50%;
+  background: rgba(4, 25, 22, .28);
+  filter: blur(10px);
+  box-shadow: none;
+  animation: mascotShadow 5.5s ease-in-out infinite;
+}
+
+.mascot-float {
+  border: 3px solid #f47a25;
+  background: #ffcf67 !important;
+  display: block !important;
+}
+
+body:has(#home.active) .mascot-float {
+  display: block !important;
+}
+
+.mascot-float span {
+  background: #e65519;
+}
+
+.primary-btn,
+.generate-btn,
+.spot-action,
+.food-detail-copy .primary-btn {
+  border: 2px solid rgba(113, 39, 8, .12) !important;
+}
+
+@media (max-width: 900px) {
+  .hero-mascot {
+    width: 220px;
+    height: 275px;
+  }
+
+  .hero-mascot::after {
+    left: 52px;
+    bottom: -4px;
+    width: 145px;
+    height: 26px;
+  }
+
+  .hero-mascot span {
+    left: -10px;
+    top: 65px;
+  }
+
+  .hero-mascot img {
+    width: 175px;
+    height: 260px;
+  }
+
+  .mascot-chat {
+    width: calc(100vw - 28px);
+    max-width: 390px;
+    max-height: calc(100vh - 185px);
+  }
+
+  .chat-log {
+    max-height: 280px;
+  }
+}
+
+@media (max-width: 520px) {
+  .chat-prompts {
+    grid-template-columns: 1fr;
+  }
+
+  .chat-form {
+    grid-template-columns: 1fr;
+  }
+
+  .chat-form button {
+    min-height: 40px;
+  }
+}
+
+@keyframes mascotLiving {
+  0%,100% { transform: translateY(0) rotate(-.6deg); }
+  50% { transform: translateY(-8px) rotate(.8deg); }
+}
+
+@keyframes mascotShadow {
+  0%,100% { transform: scaleX(1); opacity: .65; }
+  50% { transform: scaleX(.88); opacity: .45; }
+}
+
+.food-card.food-river .food-visual,
+.food-detail-visual.food-river {
+  background: linear-gradient(135deg, #ed8135, #bf3c15);
+}
